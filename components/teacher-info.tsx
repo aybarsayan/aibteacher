@@ -9,8 +9,8 @@ export function TeacherInfo() {
     <section id="ogretmen" className="py-16 px-4">
       <div className="container mx-auto">
         <div className="text-center mb-12">
-          <h2 className="font-montserrat font-black text-3xl md:text-4xl mb-4">Öğretmen Bilgileri</h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-montserrat font-black text-2xl sm:text-3xl md:text-4xl mb-4">Öğretmen Bilgileri</h2>
+          <p className="text-sm sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-4 sm:px-0">
             AIB programının deneyimli eğitmeni ile tanışın
           </p>
         </div>
@@ -18,9 +18,9 @@ export function TeacherInfo() {
         <div className="max-w-4xl mx-auto">
           <Card className="overflow-hidden">
             <div className="md:flex">
-              <div className="md:w-1/3 bg-gradient-to-br from-primary/10 to-secondary/10 p-6 flex flex-col items-center justify-center">
+              <div className="md:w-1/3 bg-gradient-to-br from-primary/10 to-secondary/10 p-4 sm:p-6 flex flex-col items-center justify-center">
                 <div className="text-center">
-                  <div className="w-48 h-64 rounded-2xl overflow-hidden mx-auto mb-6 border-4 border-primary/20 shadow-lg">
+                  <div className="w-40 h-52 sm:w-48 sm:h-64 rounded-2xl overflow-hidden mx-auto mb-4 sm:mb-6 border-4 border-primary/20 shadow-lg">
                     <Image
                       src="/profil.jpg"
                       alt="Şebnem Ayan - AIB Program Öğretmeni"
@@ -31,15 +31,15 @@ export function TeacherInfo() {
                       unoptimized
                     />
                   </div>
-                  <h3 className="font-montserrat font-bold text-xl mb-2">Şebnem Ayan</h3>
-                  <p className="text-muted-foreground text-lg">AIB Program Öğretmeni</p>
+                  <h3 className="font-montserrat font-bold text-lg sm:text-xl mb-2">Şebnem Ayan</h3>
+                  <p className="text-muted-foreground text-base sm:text-lg">AIB Program Öğretmeni</p>
                 </div>
               </div>
 
-              <div className="md:w-2/3 p-8">
+              <div className="md:w-2/3 p-4 sm:p-6 md:p-8">
                 <CardHeader className="px-0 pt-0">
-                  <CardTitle className="font-montserrat text-2xl mb-4">Deneyim ve Uzmanlık</CardTitle>
-                  <CardDescription className="text-base leading-relaxed">
+                  <CardTitle className="font-montserrat text-xl sm:text-2xl mb-4">Deneyim ve Uzmanlık</CardTitle>
+                  <CardDescription className="text-sm sm:text-base leading-relaxed">
                     Yapay Zeka ve Uluslararası Bakalorya programlarında uzmanlaşmış, önceden İngilizce öğretmenliği
                     yapmış, çocukların teknoloji ile olan ilişkilerini güçlendiren yenilikçi öğretim metodları
                     geliştiren deneyimli bir eğitimci.
@@ -90,7 +90,7 @@ export function TeacherInfo() {
                   </div>
 
                   <div className="space-y-3">
-                    <h4 className="font-montserrat font-bold">Uzmanlık Alanları</h4>
+                    <h4 className="font-montserrat font-bold text-base sm:text-lg">Uzmanlık Alanları</h4>
                     <div className="flex flex-wrap gap-2">
                       <Badge variant="secondary">Yapay Zeka Eğitimi</Badge>
                       <Badge variant="outline">IB Metodolojisi</Badge>

@@ -12,8 +12,8 @@ export function Header() {
                 <span className="text-primary-foreground font-bold text-sm">AIB</span>
               </div>
               <div>
-                <h1 className="font-montserrat font-bold text-lg text-foreground">Kariyer Koleji</h1>
-                <p className="text-xs text-muted-foreground">AIB Program</p>
+                <h1 className="font-montserrat font-bold text-sm sm:text-lg text-foreground">Kariyer Koleji</h1>
+                <p className="text-[10px] sm:text-xs text-muted-foreground">AIB Program</p>
               </div>
             </a>
           </div>

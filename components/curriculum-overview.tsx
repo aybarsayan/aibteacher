@@ -34,24 +34,24 @@ export function CurriculumOverview() {
     <section id="mufredat" className="py-16 px-4 bg-muted/30">
       <div className="container mx-auto">
         <div className="text-center mb-12">
-          <h2 className="font-montserrat font-black text-3xl md:text-4xl mb-4">Haftalık Müfredat</h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-montserrat font-black text-2xl sm:text-3xl md:text-4xl mb-4">Haftalık Müfredat</h2>
+          <p className="text-sm sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-4 sm:px-0">
             Sınıf seviyesine göre detaylı ders planları ve haftalık etkinlikler
           </p>
         </div>
 
         <Tabs value={selectedGrade} onValueChange={setSelectedGrade} className="w-full">
-          <TabsList className="grid w-full grid-cols-4 mb-8">
-            <TabsTrigger value="1" className="text-sm font-medium">
+          <TabsList className="grid w-full grid-cols-2 sm:grid-cols-4 mb-8">
+            <TabsTrigger value="1" className="text-xs sm:text-sm font-medium">
               1. Sınıf
             </TabsTrigger>
-            <TabsTrigger value="2" className="text-sm font-medium">
+            <TabsTrigger value="2" className="text-xs sm:text-sm font-medium">
               2. Sınıf
             </TabsTrigger>
-            <TabsTrigger value="3" className="text-sm font-medium">
+            <TabsTrigger value="3" className="text-xs sm:text-sm font-medium">
               3. Sınıf
             </TabsTrigger>
-            <TabsTrigger value="4" className="text-sm font-medium">
+            <TabsTrigger value="4" className="text-xs sm:text-sm font-medium">
               4. Sınıf
             </TabsTrigger>
           </TabsList>
@@ -59,8 +59,8 @@ export function CurriculumOverview() {
           <TabsContent value={selectedGrade} className="space-y-6">
             <Card>
               <CardHeader>
-                <CardTitle className="font-montserrat text-2xl">{currentGrade.title}</CardTitle>
-                <CardDescription className="text-base">{currentGrade.description}</CardDescription>
+                <CardTitle className="font-montserrat text-xl sm:text-2xl">{currentGrade.title}</CardTitle>
+                <CardDescription className="text-sm sm:text-base">{currentGrade.description}</CardDescription>
                 <div className="flex items-center gap-4 pt-2">
                   <Badge variant="secondary" className="flex items-center gap-1">
                     <Clock className="h-3 w-3" />
@@ -80,7 +80,7 @@ export function CurriculumOverview() {
                   <CardHeader>
                     <div className="flex items-center justify-between">
                       <div className="flex-1">
-                        <CardTitle className="font-montserrat text-lg mb-2">
+                        <CardTitle className="font-montserrat text-base sm:text-lg mb-2">
                           Ünite {index + 1}: {unit.title}
                         </CardTitle>
                         <div className="flex items-center gap-2 mb-3">

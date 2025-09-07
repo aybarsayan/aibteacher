@@ -7,19 +7,19 @@ export function HeroSection() {
     <section className="py-16 px-4">
       <div className="container mx-auto">
         <div className="text-center mb-12">
-          <h1 className="font-montserrat font-black text-4xl md:text-6xl text-balance mb-6">
+          <h1 className="font-montserrat font-black text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-balance mb-6">
             <span className="text-primary">Yapay Zeka</span> ve <span className="text-secondary">IB Programı</span>
           </h1>
-          <p className="text-xl text-muted-foreground text-balance max-w-3xl mx-auto mb-8">
+          <p className="text-base sm:text-lg md:text-xl text-muted-foreground text-balance max-w-3xl mx-auto mb-8 px-4 sm:px-0">
             Çocuklarınızın geleceğe hazırlanması için tasarlanan kapsamlı AI müfredatımızı keşfedin. 1-4. sınıf öğrencileri için haftalık ders planları ve etkinlikler.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="text-lg px-8" asChild>
+            <Button size="lg" className="text-base sm:text-lg px-6 sm:px-8 w-full sm:w-auto" asChild>
               <a href="#mufredat">
                 Müfredatı İncele
               </a>
             </Button>
-            <Button variant="outline" size="lg" className="text-lg px-8 bg-transparent" asChild>
+            <Button variant="outline" size="lg" className="text-base sm:text-lg px-6 sm:px-8 bg-transparent w-full sm:w-auto" asChild>
               <a href="mailto:ayansebnem@gmail.com">
                 Öğretmenle İletişim
               </a>
@@ -27,7 +27,7 @@ export function HeroSection() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
           <Card className="p-6 text-center">
             <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
               <Brain className="h-6 w-6 text-primary" />

@@ -41,21 +41,21 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex items-center gap-4">
+      <div className="flex flex-col sm:flex-row sm:items-center gap-4">
         <Button variant="outline" onClick={onBack} className="flex items-center gap-2 bg-transparent">
           <ChevronLeft className="h-4 w-4" />
           Geri Dön
         </Button>
         <div>
-          <h1 className="font-montserrat font-black text-2xl md:text-3xl">{gradeData.title}</h1>
-          <p className="text-muted-foreground">{gradeData.description}</p>
+          <h1 className="font-montserrat font-black text-xl sm:text-2xl md:text-3xl">{gradeData.title}</h1>
+          <p className="text-sm sm:text-base text-muted-foreground">{gradeData.description}</p>
         </div>
       </div>
 
       {/* Grade Overview */}
       <Card>
         <CardHeader>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-4">
             <Badge variant="secondary" className="flex items-center gap-1">
               <Clock className="h-3 w-3" />
               {gradeData.totalWeeks} Hafta
@@ -82,8 +82,8 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
           <TabsContent key={unitIndex} value={unitIndex.toString()} className="space-y-4">
             <Card>
               <CardHeader>
-                <CardTitle className="font-montserrat text-xl">{unit.title}</CardTitle>
-                <CardDescription>
+                <CardTitle className="font-montserrat text-lg sm:text-xl">{unit.title}</CardTitle>
+                <CardDescription className="text-sm sm:text-base">
                   Bu ünite {unit.weeks} hafta sürmektedir ve {unit.weeklyPlans?.length || 0} haftalık ders planı içerir.
                 </CardDescription>
               </CardHeader>
@@ -97,13 +97,13 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
                     <Collapsible open={expandedWeeks.has(weekIndex)} onOpenChange={() => toggleWeek(weekIndex)}>
                       <CollapsibleTrigger asChild>
                         <CardHeader className="cursor-pointer hover:bg-muted/50 transition-colors">
-                          <div className="flex items-center justify-between">
-                            <div className="flex items-center gap-3">
-                              <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
-                                <span className="text-sm font-bold text-primary">{week.week}</span>
+                          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div className="flex items-center gap-2 sm:gap-3">
+                              <div className="w-7 h-7 sm:w-8 sm:h-8 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span className="text-xs sm:text-sm font-bold text-primary">{week.week}</span>
                               </div>
                               <div>
-                                <CardTitle className="text-lg font-montserrat">
+                                <CardTitle className="text-base sm:text-lg font-montserrat">
                                   Hafta {week.week}: {week.title}
                                 </CardTitle>
                                 <CardDescription className="flex items-center gap-2 mt-1">
@@ -126,13 +126,13 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
                           {/* Learning Objectives */}
                           {week.objectives && week.objectives.length > 0 && (
                             <div>
-                              <h4 className="font-semibold flex items-center gap-2 mb-3">
+                              <h4 className="font-semibold text-sm sm:text-base flex items-center gap-2 mb-3">
                                 <Target className="h-4 w-4 text-primary" />
                                 Öğrenme Hedefleri
                               </h4>
                               <ul className="space-y-2">
                                 {week.objectives.map((objective, index) => (
-                                  <li key={index} className="flex items-start gap-2 text-sm">
+                                  <li key={index} className="flex items-start gap-2 text-xs sm:text-sm">
                                     <CheckCircle className="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0" />
                                     {objective}
                                   </li>
@@ -144,14 +144,14 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
                           {/* Activities */}
                           {week.activities && week.activities.length > 0 && (
                             <div>
-                              <h4 className="font-semibold flex items-center gap-2 mb-3">
+                              <h4 className="font-semibold text-sm sm:text-base flex items-center gap-2 mb-3">
                                 <Users className="h-4 w-4 text-primary" />
                                 Aktiviteler
                               </h4>
                               <div className="space-y-2">
                                 {week.activities.map((activity, index) => (
                                   <div key={index} className="p-3 bg-muted/30 rounded-lg">
-                                    <p className="text-sm font-medium">{activity}</p>
+                                    <p className="text-xs sm:text-sm font-medium">{activity}</p>
                                   </div>
                                 ))}
                               </div>
@@ -161,7 +161,7 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
                           {/* Materials */}
                           {week.materials && week.materials.length > 0 && (
                             <div>
-                              <h4 className="font-semibold flex items-center gap-2 mb-3">
+                              <h4 className="font-semibold text-sm sm:text-base flex items-center gap-2 mb-3">
                                 <BookOpen className="h-4 w-4 text-primary" />
                                 Materyaller
                               </h4>
@@ -179,7 +179,7 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
                           {/* Evaluation */}
                           {week.evaluation && week.evaluation.length > 0 && (
                             <div>
-                              <h4 className="font-semibold flex items-center gap-2 mb-3">
+                              <h4 className="font-semibold text-sm sm:text-base flex items-center gap-2 mb-3">
                                 <CheckCircle className="h-4 w-4 text-primary" />
                                 Değerlendirme
                               </h4>
@@ -196,7 +196,7 @@ export function GradeDetail({ grade, onBack }: GradeDetailProps) {
                           {/* Homework */}
                           {week.homework && (
                             <div>
-                              <h4 className="font-semibold flex items-center gap-2 mb-3">
+                              <h4 className="font-semibold text-sm sm:text-base flex items-center gap-2 mb-3">
                                 <Home className="h-4 w-4 text-primary" />
                                 Ev Ödevi
                               </h4>
